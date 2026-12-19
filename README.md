@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="YouTube Ad Shield — a Manifest V3 extension that keeps YouTube playback clean of ads and nag dialogs" width="100%">
+  <img src=".github/assets/banner.jpg" alt="YouTube Ad Shield — a Manifest V3 extension that keeps YouTube playback clean of ads and nag dialogs" width="100%">
 </p>
 
 <h1 align="center">YouTube Ad Shield</h1>
